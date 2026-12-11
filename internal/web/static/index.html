@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>openMCX Admin</title>
+<title>openMCS Admin</title>
 <link rel="icon" href="/ui/static/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/ui/static/app.css">
 <script src="/ui/static/app.js" defer></script>
 </head>
 <body>
 <template id="logo-tpl">
-  <svg class="logo-mark" width="57" height="57" viewBox="0 0 38 38" role="img" aria-label="openMCX">
+  <svg class="logo-mark" width="57" height="57" viewBox="0 0 38 38" role="img" aria-label="openMCS">
     <rect width="38" height="38" rx="8" class="logo-bg"/>
     <text x="19" y="17" text-anchor="middle" class="logo-small">open</text>
     <text x="19" y="29" text-anchor="middle" class="logo-big">MCX</text>
@@ -20,7 +20,7 @@
 <!-- Signed out -->
 <section id="signin" class="signin" hidden>
   <div class="signin-card">
-    <div class="logo"><span data-logo></span><div><b>openMCX</b><small>Admin</small></div></div>
+    <div class="logo"><span data-logo></span><div><b>openMCS</b><small>Admin</small></div></div>
     <h1>Sign in</h1>
     <p class="sub">With your MC account at the IdMS. Only users with configuration management rights can sign in.</p>
     <p id="signin-msg" class="msg" hidden></p>
@@ -31,7 +31,7 @@
 <!-- Signed in -->
 <div id="app" class="shell" hidden>
   <nav class="side" aria-label="Sections">
-    <div class="logo"><span data-logo></span><div><b>openMCX</b><small>Admin</small></div></div>
+    <div class="logo"><span data-logo></span><div><b>openMCS</b><small>Admin</small></div></div>
     <ul id="menu">
       <li><a href="#dashboard" data-view="dashboard">Dashboard</a></li>
       <li><a href="#users" data-view="users">Users <span class="tag" id="user-count"></span></a></li>
@@ -191,7 +191,7 @@
           <h2>On the device</h2>
           <ol class="steps">
             <li>The user sets a password from the one-time IdMS link (Users → Password link).</li>
-            <li>Android: scan the QR code in openMCX, or open the link.</li>
+            <li>Android: scan the QR code in openMCS, or open the link.</li>
             <li>C++ client or dispatcher: <span class="mono">mcx-client --config device.json --activate &lt;link&gt; --password-file pw</span></li>
             <li>The client signs in, and the Credential Service issues its SIP credential.</li>
           </ol>

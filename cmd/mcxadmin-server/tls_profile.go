@@ -1,8 +1,8 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
-// The 3GPP TLS profile of MCX Admin's TLS server and clients, as for the OpenMCX servers' (openmcx-server
+// The 3GPP TLS profile of MCX Admin's TLS server and clients, as for the OpenMCS servers' (openmcs-server
 // services/internal/common/tls_profile.go): TS 33.210 clause 6.2, which TS 33.180 clause 6.1 refers to through
 // TS 33.310 annex E. TLS 1.2 and 1.3; for TLS 1.2 only ECDHE with AEAD (clause 6.2.3); TLS 1.3 keeps crypto/tls's
 // suites (RFC 8446 section 9.1). crypto/tls has no finite field Diffie-Hellman and no SHA-1 signatures in TLS 1.2

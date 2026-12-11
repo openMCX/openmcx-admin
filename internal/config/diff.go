@@ -1,10 +1,10 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // The change preview: two documents compared user by user, group by group and template by template.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package config
 
 import (

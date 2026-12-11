@@ -1,11 +1,11 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // The Credential Service projection: account status changes turned into suspending, resuming or removing the
 // account's SIP credential.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package project
 
 import (

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# OpenMCX Licence Information : AGPL-3.0-or-later
+# OpenMCS Licence Information : AGPL-3.0-or-later
 #
 
 # Proves a backup restores the same store: seeds a store with mcxadmin-server --import

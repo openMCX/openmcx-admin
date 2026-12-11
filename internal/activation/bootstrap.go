@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Package activation builds what a one-time activation URL delivers (slice F1, plan
@@ -78,7 +78,7 @@ type Config struct {
 }
 
 // ------------------------------------------------------------------------------
-// Package is the bootstrap package of one user, in OpenMCX's own format "openmcx-activation-1": the system's
+// Package is the bootstrap package of one user, in OpenMCS's own format "openmcx-activation-1": the system's
 // endpoints, the user's identities and first group, the trust root and the UE initial configuration document.
 func Package(cfg *Config, doc *config.Document, user config.User) (map[string]any, error) {
 	root, err := os.ReadFile(cfg.TrustRootFile)
@@ -131,7 +131,7 @@ func Package(cfg *Config, doc *config.Document, user config.User) (map[string]an
 	return out, nil
 }
 
-// The <mcptt-UE-initial-configuration> of TS 24.484 clause 7.2.2.1, in the form openmcx-server serves:
+// The <mcptt-UE-initial-configuration> of TS 24.484 clause 7.2.2.1, in the form openmcs-server serves:
 // the application servers, the XCAP roots and the service identities. The lab has no PLMN, so those elements carry
 // fixed lab values.
 type ueInitialConfig struct {

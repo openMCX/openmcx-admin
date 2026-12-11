@@ -4,7 +4,7 @@ Status: B1 and B2 done. Split in two:
 
 - **B1 (this repository):** the MySQL store with revisions, audit and outbox; the `/v1` API with optimistic
   concurrency; uploads applied in batches; export and rollback; administrators signed in through IdMS.
-- **B2 (`openmcx-server`):** IdMS password hashing, set-password and reset links, and account status
+- **B2 (`openmcs-server`):** IdMS password hashing, set-password and reset links, and account status
   from the store. It changes no 3GPP behaviour (conformance guard).
 
 ## Store (MySQL, database `mcxadmin` on the shared engine)

@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Command mcxadmin works on MCX Admin configuration documents (docs/SLICE_A.md):
@@ -12,7 +12,7 @@
 //	mcxadmin sheet <config.json> <upload.xlsx | users.csv [groups.csv]> [report dir]
 //	                                                 the new document; with row errors, the sheets back with an error column
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package main
 
 import (

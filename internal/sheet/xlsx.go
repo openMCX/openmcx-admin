@@ -1,10 +1,10 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // The XLSX workbook (read and template) and the CSV template and error report of the bulk upload.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package sheet
 
 import (
@@ -113,7 +113,7 @@ func headerNames(columns []Column) []string {
 // ------------------------------------------------------------------------------
 // helpRows is the help sheet: the rules, each column of both sheets with its help, and the system's templates.
 func helpRows(doc *config.Document) [][]string {
-	rows := [][]string{{"openMCX Admin bulk upload", "", "A column marked * is required. Lists are separated by ;."}, nil}
+	rows := [][]string{{"openMCS Admin bulk upload", "", "A column marked * is required. Lists are separated by ;."}, nil}
 	for _, sheet := range []struct {
 		name    string
 		columns []Column

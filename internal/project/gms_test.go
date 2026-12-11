@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Tests of the GMS projection: writes per revision, retry after a refusal, and the import of XCAP changes.

@@ -1,10 +1,10 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Per-user presence for the dashboard: registrations at the SIP core and the last sign-in at IdMS.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package api
 
 import (

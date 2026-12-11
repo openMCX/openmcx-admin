@@ -1,11 +1,11 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Tests of the API: sign-in, writes, uploads, rollback, accounts and links, activation, the console session,
 // status, groups and templates, audit, load, device revocation and presence.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package api
 
 import (
@@ -682,7 +682,7 @@ func TestPresence(test *testing.T) {
 			return
 		}
 		_, _ = writer.Write([]byte(`{"jsonrpc":"2.0","result":{"Domains":[{"Domain":{"Domain":"location","AoRs":[
-			{"Info":{"AoR":"bob@mcx.test","Contacts":[{"Contact":{"Address":"sip:bob@10.0.0.2","Expires":3400,"User-Agent":"openMCX Android"}}]}}]}}]},"id":1}`))
+			{"Info":{"AoR":"bob@mcx.test","Contacts":[{"Contact":{"Address":"sip:bob@10.0.0.2","Expires":3400,"User-Agent":"openMCS Android"}}]}}]}}]},"id":1}`))
 	}))
 	defer core.Close()
 	idms := fakeIdMS{"admin-token": "sip:admin.mcptt@mcx.test"}
@@ -700,7 +700,7 @@ func TestPresence(test *testing.T) {
 	users, _ := got.body["users"].(map[string]any)
 	bob, _ := users["bob"].(map[string]any)
 	admin, _ := users["admin"].(map[string]any)
-	if got.status != 200 || got.body["registered"] != float64(1) || bob["registered"] != true || bob["user_agent"] != "openMCX Android" ||
+	if got.status != 200 || got.body["registered"] != float64(1) || bob["registered"] != true || bob["user_agent"] != "openMCS Android" ||
 		bob["last_sign_in"] == nil || admin["registered"] != false || admin["last_sign_in"] != nil {
 		test.Fatalf("presence %d %v", got.status, got.body)
 	}

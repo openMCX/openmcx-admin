@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Tests of the console sign-in: the pages, the code flow with PKCE, the callback and the logout.
@@ -32,7 +32,7 @@ func TestSignIn(test *testing.T) {
 		return serve(mux, method, target, cookies...)
 	}
 	page := do("GET", "/")
-	if page.Code != 200 || !strings.Contains(page.Body.String(), "openMCX Admin") ||
+	if page.Code != 200 || !strings.Contains(page.Body.String(), "openMCS Admin") ||
 		!strings.Contains(page.Header().Get("Content-Security-Policy"), "default-src 'self'") {
 		test.Fatalf("page %d %v", page.Code, page.Header())
 	}

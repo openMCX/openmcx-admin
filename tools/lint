@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 #
-# OpenMCX Licence Information : AGPL-3.0-or-later
+# OpenMCS Licence Information : AGPL-3.0-or-later
 #
 
-# Check the Go code against the OpenMCX coding style (docs/CODING_STYLE.md): golangci-lint in the
+# Check the Go code against the OpenMCS coding style (docs/CODING_STYLE.md): golangci-lint in the
 # openmcx-lint image, with the module cache in the Docker volume mcxadmin-gopath (as tools/test).
 #   tools/lint            report (exit 0) and count per check; findings in artifacts/lint/go.txt
 #   tools/lint --strict   fail on any finding

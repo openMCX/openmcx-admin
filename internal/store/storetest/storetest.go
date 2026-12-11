@@ -1,11 +1,11 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Package storetest gives tests a store on a throwaway MySQL database (tools/test starts the server and sets
 // MCXADMIN_TEST_MYSQL); without it the test is skipped.
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package storetest
 
 import (

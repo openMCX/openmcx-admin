@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // One membership: users' group lists and groups' MCPTT, MCVideo and MCData members kept in step with each other.

@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Command mcxadmin-server serves the MCX Admin API (docs/SLICE_B.md).
@@ -14,7 +14,7 @@
 //	 "mysql_dsn_file": "...", "idms": {"url": "https://idms:8443", "client_id": "mcx-server", "secret_file": "...",
 //	 "ca_file": "..."}, "projections": {"userdb_file": "/shared/userdb.json"}}
 //
-// OpenMCX administration (no 3GPP specification).
+// OpenMCS administration (no 3GPP specification).
 package main
 
 import (

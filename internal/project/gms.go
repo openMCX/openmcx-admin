@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // The GMS projection: each revision's groups written to the GMS, and the group changes users made there by XCAP
@@ -28,7 +28,7 @@ import (
 )
 
 // GMS writes the groups of each revision to the GMS (slice D2), through its group
-// provisioning interface (openmcx-server): the GMS renders and commits them like
+// provisioning interface (openmcs-server): the GMS renders and commits them like
 // an XCAP write, so the servers and clients learn a change as they learn any other.
 // The first run writes every group, which leaves the ones the GMS already has as
 // they are; later runs write the groups changed since the last applied revision and

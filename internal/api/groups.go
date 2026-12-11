@@ -1,5 +1,5 @@
 //
-// OpenMCX Licence Information : AGPL-3.0-or-later
+// OpenMCS Licence Information : AGPL-3.0-or-later
 //
 
 // Groups and templates of the API (slice D5): listed, created or replaced and deleted, each change a revision.
@@ -16,7 +16,7 @@ import (
 )
 
 // Groups and templates (slice D5). A group is in the site.json form the GMS takes
-// (openmcx-server); its members are MCPTT IDs, and the members' other services
+// (openmcs-server); its members are MCPTT IDs, and the members' other services
 // and group lists follow them (slice D4).
 
 // ------------------------------------------------------------------------------
